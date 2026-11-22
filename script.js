@@ -317,10 +317,15 @@ if (isEnglish) {
     'エグゼクティブコーチング': 'Executive Coaching',
     'エンジニアリング組織設計': 'Engineering Organization Design',
     'これまでの経験を生かし、企業・教育機関・行政・公共団体において、次のような活動に取り組んでいます。': 'Drawing on my experience, I contribute to organizations, educational institutions, government bodies, and public organizations through the following activities.',
-    '特許': 'Patent',
+    '特許': 'PATENT',
     '情報処理装置、情報処理方法および情報処理プログラム': 'Information Processing Apparatus, Information Processing Method, and Information Processing Program',
-    '特許第7772655号 · 発明者：渡邊 大輔': 'Japanese Patent No. 7772655 · Inventor: Daisuke Watanabe',
-    '特許情報を見る ↗': 'View patent ↗',
+    '特許番号': 'Patent Number',
+    '特許第7772655号': 'Japanese Patent No. 7772655',
+    '取得日': 'Grant Date',
+    '2025年11月18日': 'November 18, 2025',
+    '発明者': 'Inventor',
+    '詳細': 'Details',
+    '特許情報 ↗': 'Google Patents ↗',
     'エンジニアリング組織づくり': 'Engineering organization development',
     'アジャイル組織変革': 'Agile organizational transformation',
     '技術顧問': 'Technical advisory',
@@ -466,7 +471,7 @@ if (isEnglish) {
     link.setAttribute('aria-label', 'Switch to Japanese');
   });
 
-  const patentLink = document.querySelector('.expertise-patent > a');
+  const patentLink = document.querySelector('.expertise-patent a[href*="patents.google.com"]');
   if (patentLink) patentLink.href = 'https://patents.google.com/patent/JP7772655B2/en';
 
   document.querySelectorAll('.site-header a[href^="#"]').forEach((link) => {
