@@ -29,7 +29,7 @@ if (isEnglish) {
   document.querySelectorAll('.ja-only').forEach((element) => element.remove());
   document.querySelectorAll('.hero-role-ja, .about-position-ja-title').forEach((element) => element.remove());
   document.documentElement.lang = 'en';
-  document.title = 'Daisuke Watanabe | SB OAI Japan · AI Engineering';
+  document.title = 'Daisuke Watanabe | AI & Technology Leadership';
   const description = document.querySelector('meta[name="description"]');
   if (description) description.content = 'Official profile of Daisuke Watanabe, VP, Head of Engineering at SB OAI Japan, focused on AI Engineering, Enterprise AI, Software Engineering, and Engineering Leadership.';
   const canonical = document.querySelector('link[rel="canonical"]');
@@ -39,13 +39,13 @@ if (isEnglish) {
   const ogLocaleAlternate = document.querySelector('meta[property="og:locale:alternate"]');
   if (ogLocaleAlternate) ogLocaleAlternate.content = 'ja_JP';
   const ogTitle = document.querySelector('meta[property="og:title"]');
-  if (ogTitle) ogTitle.content = 'Daisuke Watanabe | SB OAI Japan · AI Engineering';
+  if (ogTitle) ogTitle.content = 'Daisuke Watanabe | AI & Technology Leadership';
   const ogDescription = document.querySelector('meta[property="og:description"]');
   if (ogDescription) ogDescription.content = 'Official profile of Daisuke Watanabe, VP, Head of Engineering at SB OAI Japan, focused on Enterprise AI, Software Engineering, and Engineering Leadership.';
   const ogUrl = document.querySelector('meta[property="og:url"]');
   if (ogUrl) ogUrl.content = 'https://daisukewatanabejapan.github.io/english.html';
   const twitterTitle = document.querySelector('meta[name="twitter:title"]');
-  if (twitterTitle) twitterTitle.content = 'Daisuke Watanabe | SB OAI Japan · AI Engineering';
+  if (twitterTitle) twitterTitle.content = 'Daisuke Watanabe | AI & Technology Leadership';
   const twitterDescription = document.querySelector('meta[name="twitter:description"]');
   if (twitterDescription) twitterDescription.content = 'Official profile of Daisuke Watanabe, VP, Head of Engineering at SB OAI Japan, focused on Enterprise AI, Software Engineering, and Engineering Leadership.';
 
